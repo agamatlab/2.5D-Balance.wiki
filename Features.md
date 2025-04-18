@@ -11,11 +11,8 @@
 
 **Heavy vs. Light Characters**: Heavier characters are harder to knock off balance but slower to recover; lighter characters are quicker but easier to destabilize.
 
-## Environmental Factors
+** Enemies only die when they are knocked off.**
 
-**Wind Gusts**: Random or triggered wind effects that push characters and require compensating movements.
-
-**Edge Fighting**: Higher damage potential when fighting near ledges, but greater risk of falling.
 
 ## Advanced Techniques
 
