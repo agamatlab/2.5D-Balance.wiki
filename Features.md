@@ -1,23 +1,35 @@
-# Balance Game Mechanics
+# Balance Game Mechanics Summary
 
-- Sprinting too much tires you out, depleting energy.
-- Swinging shifts your balance. The more you swing, the more damage you deal, but you might lose balance and drop your sword.
+## Core Concept
+The Balance Meter represents physical stability. When depleted, characters become vulnerable to being knocked off platforms (which is fatal).
 
-## Core Systems
+## Key Mechanics
+- **Sprinting** depletes energy
+- **Swinging** shifts balance (more damage but risk dropping weapon)
+- **Stances** offer tradeoffs between mobility, attack power, and defense
+- **Counter-Weight Attacks** provide damage bonuses when timed with enemy movements
+- **Character Types**: Heavy (stable but slow recovery) vs. Light (quick but easily destabilized)
 
-**Stance System**: Different stances offer tradeoffs between mobility, attack power, and defensive capabilities.
+## Knocking Off Enemies
+- Combo attacks
+- Charged attacks (hold button to increase knockback)
+- Hitting enemies during their attacks
+- Hitting vulnerable enemies
+- Stance-breaking special moves
 
-**Counter-Weight Attacks**: Timing attacks to counter enemy movements provides damage bonuses.
-
-**Heavy vs. Light Characters**: Heavier characters are harder to knock off balance but slower to recover; lighter characters are quicker but easier to destabilize.
-
-** Enemies only die when they are knocked off.**
-
+## Balance Meter System
+- Visible meter below health bar (green → yellow → red)
+- Depletes from: taking hits, imperfect blocks, powerful attacks, unstable terrain
+- Recovers when inactive (rate varies by character type)
+- When fully depleted, character enters "staggered" state (2-3 seconds unable to attack/defend)
+- Only staggered characters can be knocked off platforms
 
 ## Advanced Techniques
+- **Controlled Falling**: Convert falls into attacks with perfect timing
+- **Equilibrium Dashing**: Perfect dash covering more distance
+- **Momentum Banking**: Chain movements to build momentum for specials
 
-**Controlled Falling**: Convert a fall into an attack by timing a button press perfectly.
-
-**Equilibrium Dashing**: Players can perform a perfect dash that covers more distance but requires precise timing to maintain balance on landing.
-
-**Momentum Banking**: Successfully chain movements to build momentum that can be spent on special techniques.
+## Strategic Elements
+- Position near edges when enemy balance is low
+- Different weapons affect balance differently
+- Risk/reward of using powerful attacks that deplete your own balance
